@@ -1,3 +1,9 @@
+![ESP32 prototype with sound sensor and relay module](images/prototype-exterior.jpg)
+
+![Inside the prototype enclosure showing ESP32 DevKit and relay module](images/prototype-internals.jpg)
+
+[Open the illustrated working diagram](working-diagram.md) · [Open the wiring diagram](working-diagram.svg)
+
 # Wiring and setup
 
 This guide is based on the uploaded sketch and photos. The software actively configures two channels. The photos show a sound sensor, an ESP32 DevKit, and a relay board; they do not make every wire or terminal assignment legible. Confirm labels on your exact boards before connecting power.
