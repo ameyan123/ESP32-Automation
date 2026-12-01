@@ -15,7 +15,7 @@ Two-channel light control using an ESP32 DevKit, ESP RainMaker, a digital sound 
 
 - [Firmware](firmware/rain_maker_orginal_1a/rain_maker_orginal_1a.ino)
 - [Wiring and operation guide](docs/wiring-and-setup.md)
-- [Working / wiring diagram](docs/working-diagram.svg)
+- [Working diagram and prototype photos](docs/working-diagram.md)
 
 ## Quick start
 
